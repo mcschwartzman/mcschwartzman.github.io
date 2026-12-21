@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.ef8a8b25.css",
-    "main.js": "/static/js/main.f9671e07.js",
+    "main.js": "/static/js/main.a1da70d5.js",
     "static/js/488.77cc9703.chunk.js": "/static/js/488.77cc9703.chunk.js",
     "static/media/hands_full_kayak.jpeg": "/static/media/hands_full_kayak.512fd4fe257e52000f05.jpeg",
     "static/media/rc_from_behind.jpg": "/static/media/rc_from_behind.c1bc25093fd273133cbc.jpg",
@@ -13,6 +13,7 @@
     "static/media/simroom_remote_ops.png": "/static/media/simroom_remote_ops.d849d02c5d6380907604.png",
     "static/media/brestPresentation.pdf": "/static/media/brestPresentation.47154753d2bc7b42c236.pdf",
     "static/media/mathew_charlie_presentation.png": "/static/media/mathew_charlie_presentation.29000d9abaf37ec6fb08.png",
+    "static/media/mathew_wiring_tupperware.jpg": "/static/media/mathew_wiring_tupperware.7251a17e55a3959960a5.jpg",
     "static/media/pool_blue_rov.jpeg": "/static/media/pool_blue_rov.a5addd8e8bb0c960fccb.jpeg",
     "static/media/freedive_group.jpeg": "/static/media/freedive_group.0f0a50354ce3b5e70570.jpeg",
     "static/media/aiff2025_panel.jpg": "/static/media/aiff2025_panel.aaf6d22e38cf3b27961d.jpg",
@@ -23,22 +24,24 @@
     "static/media/piloting_for_jaina.jpg": "/static/media/piloting_for_jaina.152ea6f7abfaab087fbf.jpg",
     "static/media/fbff_nature_panel.jpg": "/static/media/fbff_nature_panel.63438eeacc7d33b6bfe1.jpg",
     "static/media/loading_kayak.jpg": "/static/media/loading_kayak.3c12ebce8a3d2ff1b6fa.jpg",
+    "static/media/teaching_rov_nh.JPG": "/static/media/teaching_rov_nh.0e07196ac4d50449d1ef.JPG",
     "static/media/deploying_rov_nh.JPG": "/static/media/deploying_rov_nh.aa3866bcc7ec63dbc39e.JPG",
     "static/media/bootstrap-icons.woff?": "/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
     "static/media/mathew_as_coastx.jpeg": "/static/media/mathew_as_coastx.54b21f59384bbf0bd296.jpeg",
     "static/media/upsidedown_breathhold.jpg": "/static/media/upsidedown_breathhold.8df3053191333dc070e7.jpg",
+    "static/media/arduino_hippocamp.jpg": "/static/media/arduino_hippocamp.d2f332433719fd052d65.jpg",
     "static/media/rovers_step_repeat.jpg": "/static/media/rovers_step_repeat.313b31c50f05a21ca5fd.jpg",
     "static/media/bootstrap-icons.woff2?": "/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
     "static/media/mathew_on_computer.jpg": "/static/media/mathew_on_computer.cd7a56aa39b77e7aecca.jpg",
     "static/media/walden_ice_dive.jpeg": "/static/media/walden_ice_dive.721eb5e59d7056f734f4.jpeg",
-    "static/media/resume_professional_first.pdf": "/static/media/resume_professional_first.08e3cf8a2870f059191e.pdf",
+    "static/media/mcschwartzman_resume_2026.pdf": "/static/media/mcschwartzman_resume_2026.77c7668d3fd56032b429.pdf",
     "index.html": "/index.html",
     "main.ef8a8b25.css.map": "/static/css/main.ef8a8b25.css.map",
-    "main.f9671e07.js.map": "/static/js/main.f9671e07.js.map",
+    "main.a1da70d5.js.map": "/static/js/main.a1da70d5.js.map",
     "488.77cc9703.chunk.js.map": "/static/js/488.77cc9703.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.ef8a8b25.css",
-    "static/js/main.f9671e07.js"
+    "static/js/main.a1da70d5.js"
   ]
 }
