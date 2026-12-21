@@ -15,6 +15,7 @@ class Homebar extends Component {
                             <Nav.Link href="/#/gallery">Photos</Nav.Link>
                             <Nav.Link href="/#/publications">Publications</Nav.Link>
                             <Nav.Link href="/#/blog">Blog</Nav.Link>
+                            <Nav.Link href="/#/services">Services</Nav.Link>
                         </Nav>
                     </Navbar.Collapse>
                 </Container>

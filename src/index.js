@@ -14,6 +14,7 @@ import Gallery from './components/Gallery';
 import Resume from './components/Resume';
 import Footer from './components/Footer';
 import Blog from './components/Blog';
+import Services from './components/Services';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -34,6 +35,7 @@ root.render(
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/publications" element={<Publications />} />
             <Route path="/blog" element={<Blog /> } />
+            <Route path="/services" element={<Services /> } />
           </Routes>
         </HashRouter>
       </Col>

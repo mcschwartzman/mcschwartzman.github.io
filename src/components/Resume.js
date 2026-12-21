@@ -4,7 +4,7 @@ import Photo from './Photo'
 import { Row, Col, Container } from 'react-bootstrap';
 import Title from './Title';
 
-import resume_pdf from './files/resume_professional_first.pdf';
+import resume_pdf from './files/mcschwartzman_resume_2026.pdf';
 
 
 class Gallery extends Component {

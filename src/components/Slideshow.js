@@ -8,6 +8,7 @@ import jason_pose from './img/jason_pose.jpg';
 import welding_nap from './img/welding_nap.jpeg';
 import freedive_group from './img/freedive_group.jpeg';
 import maverick_laptop from './img/maverick_laptop.jpeg';
+import mathew_as_coastx from './img/mathew_as_coastx.jpeg';
 
 
 class Slideshow extends Component {
@@ -19,6 +20,13 @@ class Slideshow extends Component {
                     <Carousel.Caption>
                         <h3>Software Engineer</h3>
                         <p>Coding autonomous behaviors and ocean AI</p>
+                    </Carousel.Caption>
+                </Carousel.Item>
+                <Carousel.Item>
+                    <Image src={mathew_as_coastx} fluid/>
+                    <Carousel.Caption>
+                        <h3>STEM Educator</h3>
+                        <p>Experienced and dedicated robotics teacher</p>
                     </Carousel.Caption>
                 </Carousel.Item>
                 <Carousel.Item>
